@@ -1,5 +1,6 @@
 import { PALCO_CONTATO, adesivosContato } from '../data/adesivos'
 import { PalcoAdesivos } from './PalcoAdesivos'
+import { TextoRevelado } from './TextoRevelado'
 
 const contatos = [
   {
@@ -33,9 +34,9 @@ export function Contato() {
 
       <div className="pointer-events-none relative z-10 mx-auto w-full px-6 lg:w-[61.46%] lg:max-w-[1180px] lg:px-7">
         <div className="pointer-events-auto flex flex-col gap-5">
-          <h2 className="max-w-[min(903px,74%)] font-titulo text-[clamp(36px,4.17vw,80px)] leading-[1.04] font-medium tracking-[-0.02em] text-creme-suave">
+          <TextoRevelado className="max-w-[min(903px,74%)] font-titulo text-[clamp(36px,4.17vw,80px)] leading-[1.04] font-medium tracking-[-0.02em] text-creme-suave">
             Vamos construir algo juntos?
-          </h2>
+          </TextoRevelado>
 
           <p className="max-w-[min(553px,62%)] font-corpo text-[clamp(16px,0.96vw,18.4px)] leading-[1.55] text-linho/70">
             Estou em busca de oportunidades como Product e UI/UX Designer. Se o que você viu faz sentido

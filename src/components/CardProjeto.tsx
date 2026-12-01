@@ -1,4 +1,5 @@
 import type { Projeto } from '../data/projetos'
+import { BotaoRolante } from './BotaoRolante'
 import { Moldura } from './Moldura'
 
 interface CardProjetoProps {
@@ -65,14 +66,14 @@ export function CardProjeto({ projeto, primeiro }: CardProjetoProps) {
         ))}
       </ul>
 
-      <a
+      <BotaoRolante
         href={href ?? '#contato'}
-        {...(href ? { target: '_blank', rel: 'noreferrer' } : {})}
+        externo={Boolean(href)}
+        seta
         className="mt-2 inline-flex w-fit items-center gap-2 rounded-full bg-menta/15 px-5 py-2.5 font-titulo text-[13.4px] tracking-[0.03em] text-creme-suave transition-colors hover:bg-menta/25"
       >
         {acao}
-        <span aria-hidden>↗</span>
-      </a>
+      </BotaoRolante>
     </div>
   )
 

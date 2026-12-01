@@ -221,3 +221,47 @@
     mask-image: none;
   }
 }
+
+/* ==========================================================================
+   TEXTO EM MOVIMENTO
+   Duas peças pequenas, as duas feitas de máscara: o título que revela as
+   palavras ao entrar na tela (TextoRevelado) e o rótulo de botão que rola no
+   hover (BotaoRolante). Quem desativou movimento no sistema recebe os dois
+   componentes sem máscara nenhuma - isso é decidido no React, com
+   `useReducedMotion`, e não aqui.
+   ========================================================================== */
+
+.palavra {
+  display: inline-block;
+  overflow: hidden;
+  /* O recorte precisa cair abaixo da perna do "p" e da cedilha. O padding
+     empurra a borda para baixo e a margem negativa devolve o espaço, senão
+     a entrelinha de 1.04 dos títulos aumentaria. */
+  padding-bottom: 0.18em;
+  margin-bottom: -0.18em;
+}
+
+.palavra__i {
+  display: inline-block;
+  will-change: transform;
+}
+
+.rolante {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.rolante__i {
+  display: inline-block;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+/* A cópia espera uma altura inteira abaixo; no hover as duas sobem junto e
+   ela para exatamente onde a primeira estava. */
+.rolante__copia {
+  position: absolute;
+  top: 100%;
+  left: 0;
+}

@@ -1,5 +1,6 @@
 import { PALCO_HERO, adesivosHero } from '../data/adesivos'
 import { base } from '../lib/asset'
+import { BotaoRolante } from './BotaoRolante'
 import { PalcoAdesivos } from './PalcoAdesivos'
 
 /*
@@ -50,22 +51,21 @@ export function Hero() {
             </p>
 
             <div className="flex flex-wrap items-center gap-[14px] pt-3">
-              <a
+              <BotaoRolante
                 href="#trabalho"
+                seta
+                classeSeta="font-display"
                 className="inline-flex h-[48.83px] w-[168.13px] items-center justify-between rounded-full bg-pinheiro pr-[26px] pl-6 font-titulo text-[13.4px] leading-[20.83px] tracking-[0.403px] text-creme-suave transition-transform hover:-translate-y-0.5"
               >
                 Ver trabalho
-                <span className="font-display" aria-hidden>
-                  ↗
-                </span>
-              </a>
+              </BotaoRolante>
 
-              <a
+              <BotaoRolante
                 href="#contato"
                 className="inline-flex items-center rounded-full border border-creme px-6 py-[13px] font-titulo text-[13.4px] leading-[20.83px] tracking-[0.403px] text-creme transition-colors hover:bg-creme/10"
               >
                 Falar comigo
-              </a>
+              </BotaoRolante>
             </div>
           </div>
 

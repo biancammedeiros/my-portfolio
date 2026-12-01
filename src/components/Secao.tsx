@@ -1,5 +1,7 @@
 import type { ReactNode } from 'react'
 
+import { TextoRevelado } from './TextoRevelado'
+
 interface SecaoProps {
   id?: string
   /** Classes da faixa inteira - normalmente o fundo e o espaçamento vertical. */
@@ -30,15 +32,18 @@ interface TituloSecaoProps {
   escuro?: boolean
 }
 
-/** O "Heading 2" das seções: Montserrat Medium 54,4px com trecho em itálico. */
+/**
+ * O "Heading 2" das seções: Montserrat Medium 54,4px com trecho em itálico.
+ * As palavras sobem por trás de uma máscara quando a seção entra na tela.
+ */
 export function TituloSecao({ children, escuro = false }: TituloSecaoProps) {
   return (
-    <h2
+    <TextoRevelado
       className={`max-w-[860px] font-titulo text-[clamp(32px,2.83vw,54.4px)] leading-[1.04] font-medium tracking-[-0.01em] ${
         escuro ? 'text-creme-suave' : 'text-breu'
       }`}
     >
       {children}
-    </h2>
+    </TextoRevelado>
   )
 }
